@@ -99,6 +99,20 @@ The survival analysis pipeline follows:
 
 The output provides a relative risk score and a risk group (High Risk or Low Risk).
 
+## Application Screenshots
+
+### 1. Home – Existing TCGA Patient Analysis
+![Home Page](screenshots/home.png)
+
+### 2. Existing Patient – Prediction Results
+![Existing Patient Results](screenshots/existing_patient_results.png)
+
+### 3. New Patient – Multi-Omics Data Upload
+![New Patient Upload](screenshots/new_patient_upload.png)
+
+### 4. New Patient – Prediction Results
+![New Patient Results](screenshots/new_patient_results.png)
+
 ## System Architecture
 
 The overall workflow consists of the following stages:
