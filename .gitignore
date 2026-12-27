@@ -1,0 +1,52 @@
+
+# Dataset files
+data/
+*.tsv
+*.tsv.gz
+*.csv.gz
+*.parquet
+
+# Trained models
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments and Anaconda
+.venv/
+venv/
+env/
+anaconda_projects/
+.virtual_documents/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# React dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Sample uploads and prediction outputs
+sample_*.csv
+notebooks/*predictions.csv
+notebooks/final_*results.csv
